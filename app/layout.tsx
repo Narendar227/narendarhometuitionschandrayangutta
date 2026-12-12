@@ -20,11 +20,11 @@ const siteUrl = 'https://narendarhometuitions.com'
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title: {
-    default: 'Narendar Home Tuitions Chandrayangutta | Home Tutors in Chandrayangutta Hyderabad',
-    template: '%s | Narendar Home Tuitions Chandrayangutta',
+    default: 'Narendar Home Tuitions | Home Tuition in Chandrayangutta',
+    template: '%s | Narendar Home Tuitions',
   },
   description:
-    'Narendar Home Tuitions Chandrayangutta helps families enquire about one-to-one home tuition in Chandrayangutta, Hyderabad for school classes, core subjects and CBSE, ICSE or State Board learning needs.',
+    'Ask about one-to-one home tuition in Chandrayangutta, Hyderabad. Share the student’s class, subjects and preferred schedule to discuss local tutor availability.',
   keywords: [
     'home tuition Hyderabad',
     'home tutors Chandrayangutta',
@@ -48,9 +48,9 @@ export const metadata: Metadata = {
     locale: 'en_IN',
     url: siteUrl,
     siteName: 'Narendar Home Tuitions',
-    title: 'Narendar Home Tuitions Chandrayangutta | Home Tutors in Chandrayangutta Hyderabad',
+    title: 'Narendar Home Tuitions | Home Tuition in Chandrayangutta',
     description:
-      'Expert home tutors for school students in Chandrayangutta and nearby South Hyderabad neighborhoods. Personalized learning with experienced tutors. Learn Today, Lead Tomorrow.',
+      'Enquire about one-to-one home tuition in Chandrayangutta and nearby South Hyderabad. Discuss the student’s class, subjects and schedule.',
     images: [
       {
         url: '/images/narendar-logo.png',
@@ -62,9 +62,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Narendar Home Tuitions Chandrayangutta | Home Tutors in Chandrayangutta Hyderabad',
+    title: 'Narendar Home Tuitions | Chandrayangutta',
     description:
-      'Home tuition enquiries for school students in Chandrayangutta and nearby South Hyderabad neighborhoods.',
+      'Enquire about one-to-one home tuition in Chandrayangutta and nearby South Hyderabad.',
     images: ['/images/narendar-logo.png'],
   },
   robots: {
@@ -91,7 +91,7 @@ const jsonLd = {
   telephone: '+91-6302267422',
   slogan: 'Learn Today, Lead Tomorrow',
   description:
-    'Home tuition enquiries for families in Chandrayangutta, Hyderabad, including nearby South Hyderabad neighborhoods.',
+    'One-to-one home tuition enquiries in Chandrayangutta, Hyderabad. Share the student’s class, subjects and preferred schedule to discuss availability.',
   address: {
     '@type': 'PostalAddress',
     streetAddress: '8F75+JG, Chandrayangutta, Hyderabad',

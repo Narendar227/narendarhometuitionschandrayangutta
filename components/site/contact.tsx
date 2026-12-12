@@ -43,7 +43,7 @@ export function Contact() {
             <div className="rounded-3xl bg-brand p-8 text-brand-foreground shadow-xl shadow-brand/20">
               <h3 className="font-serif text-2xl font-semibold">Get in touch</h3>
               <p className="mt-2 text-sm text-brand-foreground/80">
-                We’re available all week to answer your questions.
+                Call or message us with your tuition enquiry and preferred way to be contacted.
               </p>
 
               <ul className="mt-7 flex flex-col gap-5">
@@ -122,6 +122,7 @@ export function Contact() {
                     .
                   </p>
                   <Button
+                    nativeButton={true}
                     onClick={() => setSubmitted(false)}
                     variant="outline"
                     className="mt-2 h-11 rounded-full px-6"
@@ -196,15 +197,16 @@ export function Contact() {
                   </div>
 
                   <Button
+                    nativeButton={true}
                     type="submit"
                     className="mt-2 h-13 gap-2 rounded-full bg-brand text-base font-semibold text-brand-foreground hover:bg-brand/90"
                   >
                     <Send className="size-4" />
-                    Get a Free Consultation
+                    Send tuition enquiry
                   </Button>
                   <p className="flex items-center justify-center gap-1.5 text-xs text-muted-foreground">
                     <Mail className="size-3.5" />
-                    We’ll respond within a few hours.
+                    We’ll review your enquiry and get back to you using your preferred contact method.
                   </p>
                 </form>
               )}

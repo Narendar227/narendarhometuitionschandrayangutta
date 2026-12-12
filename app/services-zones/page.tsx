@@ -4,7 +4,7 @@ import { PageHero } from '@/components/site/page-hero'
 import { Areas } from '@/components/site/areas'
 
 export const metadata: Metadata = {
-  title: 'Service Zones | Narendar Home Tuitions',
+  title: 'Home Tuition Areas in South Hyderabad',
   description:
     'Explore home tuition service zones around Chandrayangutta, including Falaknuma, Barkas, Bandlaguda, Jahanuma and nearby South Hyderabad neighborhoods.',
   keywords: [
@@ -21,8 +21,8 @@ export default function ServiceZonesPage() {
     <PageShell>
       <PageHero
         eyebrow="Service Zones"
-        title="Our Coverage Areas"
-        description="We welcome home tuition enquiries from Chandrayangutta, Falaknuma, Barkas, Bandlaguda, Jahanuma, Keshogiri and nearby South Hyderabad neighborhoods. Contact us to confirm tutor availability for your locality."
+        title="Home Tuition in Chandrayangutta and nearby areas"
+        description="Ask about private home tutoring in Chandrayangutta, Falaknuma, Barkas, Bandlaguda, Jahanuma and nearby South Hyderabad neighborhoods. Availability varies by locality."
         breadcrumbItems={[
           { label: 'Services', href: '/services' },
           { label: 'Service Zones' },

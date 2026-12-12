@@ -4,18 +4,18 @@ import { PageHero } from '@/components/site/page-hero'
 import { Testimonials } from '@/components/site/testimonials'
 
 export const metadata: Metadata = {
-  title: 'Testimonials',
+  title: 'The Home Tuition Experience',
   description:
-    'Read real feedback from families whose children learn with Narendar Home Tuitions Chandrayangutta.',
+    'Learn what to expect when enquiring about one-to-one home tuition in Chandrayangutta: a discussion about learning needs, schedule and tutor availability.'
 }
 
 export default function TestimonialsPage() {
   return (
     <PageShell>
       <PageHero
-        eyebrow="Testimonials"
-        title="What parents say about us"
-        description="Real feedback from families whose children learn with Narendar Home Tuitions Chandrayangutta."
+        eyebrow="The learning experience"
+        title="What to expect from home tuition"
+        description="Start with a conversation about your student’s class, subjects and preferred routine, then discuss suitable options and local availability."
         breadcrumbItems={[{ label: 'Testimonials' }]}
       />
       <Testimonials />

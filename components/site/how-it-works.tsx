@@ -6,22 +6,22 @@ const STEPS = [
   {
     icon: PhoneCall,
     title: 'Contact Us',
-    desc: 'Call or message us with your requirement and preferred timings.',
+    desc: 'Tell us the student’s class, subjects, locality and preferred schedule.',
   },
   {
     icon: ClipboardList,
-    title: 'Understand Requirements',
-    desc: 'We understand the student’s class, subjects, board and learning goals.',
+    title: 'Talk through the details',
+    desc: 'We’ll learn about the student’s class, curriculum, subjects and priorities.',
   },
   {
     icon: UserCheck,
-    title: 'Assign the Best Tutor',
-    desc: 'We match you with the most suitable verified, experienced tutor.',
+    title: 'Discuss tutor options',
+    desc: 'We’ll check availability and talk through relevant tutor experience.',
   },
   {
     icon: Rocket,
-    title: 'Start Home Tuition',
-    desc: 'Classes begin at your home with regular progress tracking.',
+    title: 'Agree on next steps',
+    desc: 'If the arrangement suits your family, confirm the schedule directly with us.',
   },
 ]
 
@@ -38,7 +38,7 @@ export function HowItWorks() {
             Getting started is simple
           </h2>
           <p className="max-w-2xl text-base leading-relaxed text-pretty text-brand-foreground/80 sm:text-lg">
-            Four easy steps to bring an expert tutor home.
+            Start with a conversation about what the student needs and what works for your family.
           </p>
         </ScrollReveal>
 

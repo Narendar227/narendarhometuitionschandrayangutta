@@ -4,18 +4,18 @@ import { PageHero } from '@/components/site/page-hero'
 import { Faq } from '@/components/site/faq'
 
 export const metadata: Metadata = {
-  title: 'FAQ',
+  title: 'Home Tuition Questions and Answers',
   description:
-    'Frequently asked questions about our home tuition services, tutors, boards, timings and fees.',
+    'Answers about home tuition enquiries in Chandrayangutta, including subjects, nearby areas, schedules, fees and how to contact Narendar Home Tuitions.'
 }
 
 export default function FaqPage() {
   return (
     <PageShell>
       <PageHero
-        eyebrow="FAQ"
-        title="Frequently asked questions"
-        description="Everything you need to know about our home tuition services."
+        eyebrow="Helpful answers"
+        title="Home tuition questions, answered"
+        description="Find out what to include in an enquiry, which areas to ask about and how to discuss a suitable tuition schedule."
         breadcrumbItems={[{ label: 'FAQ' }]}
       />
       <Faq />

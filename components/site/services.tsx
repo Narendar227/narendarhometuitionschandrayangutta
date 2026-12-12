@@ -12,33 +12,33 @@ import { SectionHeading } from './section-heading'
 const SERVICES = [
   {
     icon: Home,
-    title: 'Premium Home Tuition',
-    desc: 'Certified tutors teaching at your home with personalized curriculum, eliminating travel and maximizing learning time.',
+    title: 'Tuition at Home',
+    desc: 'Arrange lessons in the familiar setting of home, with timing and subject needs discussed before a tutor is matched.',
   },
   {
     icon: UserRound,
-    title: 'Expert Private Tutors',
-    desc: 'Highly qualified private tutors carefully matched to your child&apos;s specific learning requirements and academic goals.',
+    title: 'Private Subject Support',
+    desc: 'Share the topics your student is working on so we can consider tutors with relevant subject experience.',
   },
   {
     icon: GraduationCap,
-    title: 'Personalized One-to-One Sessions',
-    desc: 'Complete undivided attention with customized lesson plans designed specifically for your child&apos;s learning style.',
+    title: 'One-to-One Learning',
+    desc: 'Individual sessions give students room to ask questions and work through concepts at a comfortable pace.',
   },
   {
     icon: BookOpenCheck,
-    title: 'Board Exam Coaching',
-    desc: 'Comprehensive exam preparation with strategic planning, intensive practice tests and time management coaching.',
+    title: 'Exam Preparation',
+    desc: 'Plan revision around the student’s syllabus, upcoming assessments and areas where extra practice would help.',
   },
   {
     icon: PencilRuler,
-    title: 'Concept Clarity & Practice',
-    desc: 'Strong foundation building with concept clarity, regular assignments and performance tracking for consistent progress.',
+    title: 'Homework & Concept Help',
+    desc: 'Get support with classwork, assignments and building a clearer understanding of challenging topics.',
   },
   {
     icon: TrendingUp,
-    title: 'Academic Excellence Programs',
-    desc: 'Targeted intervention to improve weak subjects, boost grades and develop strong subject expertise.',
+    title: 'Ongoing Academic Support',
+    desc: 'Discuss learning priorities and preferred routines for steady, subject-by-subject support through the term.',
   },
 ]
 
@@ -47,9 +47,9 @@ export function Services() {
     <section id="services" className="scroll-mt-20 bg-background py-20 lg:py-28">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <SectionHeading
-          eyebrow="Our Services"
-          title="Comprehensive Tutoring Solutions for Academic Excellence"
-          description="Narendar Home Tuitions offers specialized services designed to deliver measurable academic improvement with expert guidance and personalized attention."
+          eyebrow="How we can help"
+          title="A practical plan for the student’s needs"
+          description="From regular subject practice to focused exam revision, we begin with the student’s class, learning goals and preferred routine."
           className="mx-auto"
         />
 

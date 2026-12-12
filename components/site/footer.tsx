@@ -13,12 +13,12 @@ const QUICK_LINKS = [
 ]
 
 const SERVICES = [
-  'Premium Home Tuition',
-  'Certified Private Tutors',
-  'Personalized One-to-One Sessions',
-  'Board Exam Coaching',
-  'Concept Clarity & Practice',
-  'Academic Excellence Programs',
+  'One-to-one home tuition',
+  'Subject-wise support',
+  'Exam revision planning',
+  'Homework guidance',
+  'Concept practice',
+  'School curriculum support',
 ]
 
 const AREAS = [

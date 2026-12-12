@@ -1,11 +1,11 @@
-import { Quote, Star } from 'lucide-react'
+import { Quote } from 'lucide-react'
 import { ScrollReveal } from './scroll-reveal'
 import { SectionHeading } from './section-heading'
 
 const TESTIMONIALS = [
-  { name: 'Parent testimonial', role: 'Add verified parent feedback', quote: 'Share a verified parent experience here after receiving permission to publish it.', initials: 'PT' },
-  { name: 'Student testimonial', role: 'Add verified student feedback', quote: 'Share a verified student learning story here after receiving permission to publish it.', initials: 'ST' },
-  { name: 'Tutor testimonial', role: 'Add verified tutor feedback', quote: 'Share a verified tutor experience here after receiving permission to publish it.', initials: 'TT' },
+  { name: 'Learning at home', role: 'A familiar setting', quote: 'Discuss a home lesson routine that fits the student’s class, subjects and family schedule.', initials: 'LH' },
+  { name: 'Focused practice', role: 'One-to-one support', quote: 'Use individual lessons to ask questions, revisit class topics and practise at a comfortable pace.', initials: 'FP' },
+  { name: 'Clear communication', role: 'A considered next step', quote: 'Share the student’s learning needs first, then talk through tutor availability and the suitable next steps.', initials: 'CC' },
 ]
 
 export function Testimonials() {
@@ -13,9 +13,9 @@ export function Testimonials() {
     <section id="testimonials" className="scroll-mt-20 bg-secondary/40 py-20 lg:py-28">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <SectionHeading
-          eyebrow="Testimonials"
-          title="Stories from the Narendar community"
-          description="Verified feedback from parents, students and tutors can be added here as it becomes available."
+          eyebrow="The learning experience"
+          title="A thoughtful start to home tuition"
+          description="Every enquiry is a chance to understand the student’s needs, talk through practical options and find out whether a suitable tutor is available."
           className="mx-auto"
         />
 
@@ -28,11 +28,6 @@ export function Testimonials() {
             >
               <Quote className="size-8 text-gold" />
               <p className="mt-4 flex-1 text-sm leading-relaxed text-foreground/85">“{t.quote}”</p>
-              <div className="mt-5 flex items-center gap-1 text-gold" aria-label="5 out of 5 stars">
-                {Array.from({ length: 5 }).map((_, s) => (
-                  <Star key={s} className="size-4 fill-current" />
-                ))}
-              </div>
               <div className="mt-4 flex items-center gap-3 border-t border-border pt-4">
                 <span className="flex size-11 items-center justify-center rounded-full bg-brand font-semibold text-brand-foreground">
                   {t.initials}

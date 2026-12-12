@@ -4,9 +4,9 @@ import { PageHero } from '@/components/site/page-hero'
 import { MapSection } from '@/components/site/map-section'
 
 export const metadata: Metadata = {
-  title: 'Contact',
+  title: 'Contact Our Tuition Team',
   description:
-    'Get in touch with Narendar Home Tuitions Chandrayangutta. Call, WhatsApp or send a message to book a parent enquiry.',
+    'Contact Narendar Home Tuitions about home tutoring in Chandrayangutta and nearby Hyderabad neighborhoods. Call or WhatsApp with your enquiry.'
 }
 
 export default function ContactPage() {
@@ -14,8 +14,8 @@ export default function ContactPage() {
     <PageShell>
       <PageHero
         eyebrow="Contact"
-        title="Get in touch with us"
-        description="Reach out and we'll match your child with the perfect tutor. Call, WhatsApp or send us a message."
+        title="Let’s discuss your tuition enquiry"
+        description="Call or WhatsApp Narendar Home Tuitions with the student’s class, subjects and locality. We’ll talk through your requirement and current availability."
         breadcrumbItems={[{ label: 'Contact Us' }]}
       />
       <MapSection />

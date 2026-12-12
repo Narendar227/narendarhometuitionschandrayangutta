@@ -54,8 +54,8 @@ export function Curriculum() {
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <SectionHeading
           eyebrow="Subjects We Teach"
-          title="All subjects, all classes, all boards"
-          description="Whatever the subject or grade, we have the right tutor to help your child succeed."
+          title="Tuition enquiries by subject and class"
+          description="Tell us what the student is studying and where they need support. We’ll confirm which subject and curriculum options are currently available."
           className="mx-auto"
         />
 

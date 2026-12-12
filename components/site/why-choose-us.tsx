@@ -14,43 +14,43 @@ import { SectionHeading } from './section-heading'
 const FEATURES = [
   {
     icon: Award,
-    title: 'Certified Expert Tutors',
-    desc: 'Highly qualified educators with years of experience delivering proven academic results.',
+    title: 'Subject-aware tutor options',
+    desc: 'Tell us the student’s class and subjects so we can discuss tutors with relevant teaching experience, subject to availability.',
   },
   {
     icon: BadgeCheck,
-    title: 'Thoroughly Verified',
-    desc: 'Complete background verification and credibility checks on all tutors for your child&apos;s safety.',
+    title: 'A considered match',
+    desc: 'We discuss the student’s needs and tutor availability before a family decides on next steps.',
   },
   {
     icon: UserRound,
-    title: 'Exclusive One-to-One',
-    desc: 'Complete undivided attention with teaching methods customized to your child&apos;s learning style.',
+    title: 'One-to-one attention',
+    desc: 'Individual tuition gives the student space to ask questions and work through topics at their own pace.',
   },
   {
     icon: CalendarClock,
-    title: 'Schedule Flexibility',
-    desc: 'Classes at convenient times matching your family schedule and child&apos;s comfort.',
+    title: 'A schedule that works',
+    desc: 'Share your preferred days and times so we can check whether a suitable tutor is available.'
   },
   {
     icon: IndianRupee,
-    title: 'Competitive Pricing',
-    desc: 'Transparent fees with exceptional value for premium quality tutoring services.',
+    title: 'Fees discussed clearly',
+    desc: 'Tuition fees depend on the class, subjects, schedule and arrangement; ask us for details based on your enquiry.'
   },
   {
     icon: BrainCircuit,
-    title: 'Deep Concept Mastery',
-    desc: 'Building strong foundations and genuine understanding instead of superficial memorization.',
+    title: 'Space to ask questions',
+    desc: 'One-to-one lessons give students time to revisit topics, clarify doubts and practise concepts.'
   },
   {
     icon: ClipboardCheck,
-    title: 'Performance Tracking',
-    desc: 'Regular detailed assessments, progress reports and continuous performance monitoring.',
+    title: 'Support around schoolwork',
+    desc: 'Discuss homework, upcoming assessments and the topics where the student would value extra guidance.'
   },
   {
     icon: Users,
-    title: 'Customized Learning Plans',
-    desc: 'Individualized curriculum designed around each student&apos;s strengths, weaknesses and goals.',
+    title: 'Goals shaped to the student',
+    desc: 'Explain the student’s learning priorities so you can discuss a suitable focus for tuition sessions.'
   },
 ]
 
@@ -60,8 +60,8 @@ export function WhyChooseUs() {
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <SectionHeading
           eyebrow="Why Choose Us"
-          title="Why Families Choose Narendar Home Tuitions"
-          description="Expert tutors combined with proven teaching methodologies and comprehensive support for consistent academic excellence."
+          title="Practical support, shaped around the student"
+          description="Discuss one-to-one home tuition, subject needs, preferred timings and local tutor availability with Narendar Home Tuitions."
           className="mx-auto"
         />
 

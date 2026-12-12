@@ -33,7 +33,7 @@ export function Areas({ isHomepage = true }: { isHomepage?: boolean }) {
           eyebrow="Service Zones"
           title={isHomepage ? 'Home tuition around Chandrayangutta' : 'Chandrayangutta service zones'}
 description={isHomepage
-            ? 'Explore home tuition enquiries in Chandrayangutta and nearby South Hyderabad neighborhoods. Choose your locality and share the student’s class, subjects and preferred schedule.'
+            ? 'Looking for a home tutor in Chandrayangutta or nearby South Hyderabad? Choose your locality, then tell us the student’s class, subjects and preferred schedule.'
             : 'Our Chandrayangutta service area includes Falaknuma, Barkas, Bandlaguda, Jahanuma, Keshogiri and nearby neighborhoods. Contact us to confirm tutor availability for your address.'
           }
           className="mx-auto"

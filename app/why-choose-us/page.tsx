@@ -4,18 +4,18 @@ import { PageHero } from '@/components/site/page-hero'
 import { WhyChooseUs } from '@/components/site/why-choose-us'
 
 export const metadata: Metadata = {
-  title: 'Why Choose Us',
+  title: 'Choosing Home Tuition in Chandrayangutta',
   description:
-    'Discover why parents trust Narendar Home Tuitions Chandrayangutta — experienced verified tutors, one-to-one learning, flexible timings and affordable fees.',
+    'Explore one-to-one home tuition, subject-focused support and schedule options in Chandrayangutta. Ask about local tutor availability and fees.'
 }
 
 export default function WhyChooseUsPage() {
   return (
     <PageShell>
       <PageHero
-        eyebrow="Why Choose Us"
-        title="Why parents trust Narendar Home Tuitions Chandrayangutta"
-        description="We combine great tutors with a proven learning system designed to deliver real, measurable results."
+        eyebrow="A considered approach"
+        title="Home tuition that starts with your student"
+        description="Tell us about the student’s class, subjects and preferred routine. We’ll discuss practical options and whether a suitable tutor is available."
         breadcrumbItems={[{ label: 'Why Choose Us' }]}
       />
       <WhyChooseUs />

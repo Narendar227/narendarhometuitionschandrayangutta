@@ -1,9 +1,8 @@
 import Image from 'next/image'
 import Link from 'next/link'
-import { CheckCircle2, GraduationCap, Star, UserPlus, MessageCircle } from 'lucide-react'
+import { CheckCircle2, GraduationCap, UserPlus } from 'lucide-react'
 import { Button } from '@/components/ui/button'
 import { ScrollReveal } from './scroll-reveal'
-import { WHATSAPP_URL } from './site-data'
 
 const BOARDS = ['CBSE', 'ICSE', 'State Board', 'IB', 'IGCSE']
 
@@ -26,8 +25,7 @@ export function Hero() {
         <div className="flex flex-col items-start gap-6">
           <ScrollReveal delay={80}>
             <h1 className="font-serif text-4xl font-semibold leading-[1.08] text-balance text-brand sm:text-5xl lg:text-6xl">
-              Narendar Home Tuitions{' '}
-              {' '}
+              Narendar Home Tuitions&nbsp;
               <span className="relative whitespace-nowrap text-brand">
                 Chandrayangutta
                 <span
@@ -40,7 +38,7 @@ export function Hero() {
 
           <ScrollReveal delay={160}>
             <p className="max-w-xl text-lg leading-relaxed text-pretty text-muted-foreground">
-              Thoughtful one-to-one home tuition support for school students in Chandrayangutta and nearby South Hyderabad neighborhoods, with enquiries welcomed for core subjects and CBSE, ICSE and State Board learning needs.
+              Give your child focused support at home. Tell us their class, subjects and learning goals, and we’ll help you explore one-to-one tuition options in Chandrayangutta and nearby South Hyderabad.
             </p>
           </ScrollReveal>
 
@@ -77,7 +75,7 @@ export function Hero() {
             <div className="overflow-hidden rounded-[2rem] border border-border bg-card shadow-2xl shadow-brand/10">
               <Image
                 src="/images/chandrayangutta-hero-tutor.png"
-                alt="An experienced home tutor teaching a student one-to-one"
+                alt="A tutor helping a student with a lesson at home"
                 width={720}
                 height={720}
                 className="h-full w-full object-cover"
@@ -90,18 +88,18 @@ export function Hero() {
                 <CheckCircle2 className="size-6" />
               </span>
               <div>
-                <p className="text-sm font-bold text-brand">Verified Tutors</p>
-                <p className="text-xs text-muted-foreground">Background checked</p>
+                <p className="text-sm font-bold text-brand">Tutor enquiries</p>
+                <p className="text-xs text-muted-foreground">Availability by area</p>
               </div>
             </div>
 
             <div className="absolute -right-2 top-6 flex items-center gap-3 rounded-2xl border border-border bg-background/95 p-4 shadow-xl backdrop-blur sm:-right-6">
               <span className="flex size-11 items-center justify-center rounded-xl bg-gold/15 text-gold">
-                <Star className="size-6 fill-current" />
+                <GraduationCap className="size-6" />
               </span>
               <div>
-                <p className="text-sm font-bold text-brand">1:1 Support</p>
-                <p className="text-xs text-muted-foreground">Focused learning plans</p>
+                <p className="text-sm font-bold text-brand">One-to-one tuition</p>
+                <p className="text-xs text-muted-foreground">Discuss the student’s needs</p>
               </div>
             </div>
           </div>

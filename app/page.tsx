@@ -1,3 +1,4 @@
+import type { Metadata } from 'next'
 import { Navbar } from '@/components/site/navbar'
 import { Hero } from '@/components/site/hero'
 import { About } from '@/components/site/about'
@@ -12,6 +13,12 @@ import { Faq } from '@/components/site/faq'
 import { MapSection } from '@/components/site/map-section'
 import { Footer } from '@/components/site/footer'
 import { FloatingButtons } from '@/components/site/floating-buttons'
+
+export const metadata: Metadata = {
+  title: 'Home Tuition in Chandrayangutta, Hyderabad',
+  description:
+    'Explore one-to-one home tuition in Chandrayangutta and nearby South Hyderabad. Share your student’s class, subjects and schedule to discuss tutor availability.',
+}
 
 export default function Home() {
   return (

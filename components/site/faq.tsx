@@ -7,14 +7,14 @@ import { ScrollReveal } from './scroll-reveal'
 import { SectionHeading } from './section-heading'
 
 const FAQS = [
-  { q: 'How can I find a home tutor in Chandrayangutta?', a: 'Share the student’s class, board, subjects and preferred locality through our parent enquiry form or by phone. We will review the requirement and discuss suitable tutor options for your home.' },
-  { q: 'Which classes and subjects are covered?', a: 'We accept enquiries for school classes and commonly requested subjects including mathematics, science, English, social studies and languages. Availability depends on the specific requirement.' },
-  { q: 'Do you support CBSE, ICSE and Telangana State Board?', a: 'Yes, we can discuss home tuition requirements for CBSE, ICSE and State Board students and match the request with relevant subject and curriculum experience.' },
-  { q: 'Do you provide home tuition in Falaknuma and Barkas?', a: 'Families in Falaknuma, Barkas, Bandlaguda and Jahanuma can contact us with their class, subject and schedule to confirm tutor availability.' },
-  { q: 'Can I enquire about tutors in Falaknuma or Barkas?', a: 'Yes. Tell us your locality, class and subjects so we can check tutor options in Falaknuma, Barkas, Bandlaguda and nearby areas.' },
-  { q: 'How does the tutor-matching process work?', a: 'We first understand the student’s learning goals, subjects, board, schedule and locality. We then use that information to discuss an appropriate tutor profile before classes begin.' },
-  { q: 'Is tuition available in nearby Chandrayangutta localities?', a: 'We receive enquiries from Chandrayangutta, Falaknuma, Barkas, Bandlaguda, Jahanuma, Keshogiri and nearby neighborhoods. Please contact us to confirm current coverage.' },
-  { q: 'How do I contact Narendar Home Tuitions Chandrayangutta?', a: 'Call or WhatsApp the number shown on this website, or use the parent enquiry form. Include a preferred callback time and the student’s tuition requirement so we can respond clearly.' },
+  { q: 'How do I enquire about home tuition?', a: 'Use the parent enquiry form or call us. Include the student’s class, subjects, locality and preferred timings so we can understand the request and discuss possible next steps.' },
+  { q: 'Which classes and subjects can I ask about?', a: 'You can enquire about the classes and subjects listed on our website, including Maths, Science, English, languages and social studies. We confirm availability based on the specific requirement.' },
+  { q: 'Can you help with different school boards?', a: 'Tell us which curriculum the student follows. We’ll discuss the subject requirements and check whether a suitable tutor is available for that board.' },
+  { q: 'Can I request a particular lesson schedule?', a: 'Include your preferred days and times in the enquiry. We’ll discuss whether a tutor is available for that schedule.' },
+  { q: 'How are tutor options discussed?', a: 'We start with the student’s class, subject priorities, locality and schedule. From there, we can discuss relevant tutor experience and whether the proposed arrangement fits your needs.' },
+  { q: 'What details help us understand the request?', a: 'Share the student’s class, subjects, curriculum, locality and preferred lesson times. You can also mention topics or learning goals to focus on.' },
+  { q: 'How much do home tuition sessions cost?', a: 'Fees can depend on the class, subject, schedule and tuition arrangement. Contact us with the student’s requirements so we can discuss the applicable details.' },
+  { q: 'How can I contact Narendar Home Tuitions?', a: 'Use the parent enquiry form or contact us by phone. Include the student’s class, subjects and locality so we can discuss your requirements.' },
 ]
 
 function FaqItem({ q, a }: { q: string; a: string }) {
@@ -72,7 +72,7 @@ export function Faq() {
         <SectionHeading
           eyebrow="FAQ"
           title="Frequently asked questions"
-          description="Everything you need to know about our home tuition services."
+          description="Practical details on subjects, schedules, fees and what to include when you contact us."
           className="mx-auto"
         />
 
